@@ -1,0 +1,23 @@
+{
+  "name": "mern-rag-chatbot-backend",
+  "version": "1.0.0",
+  "description": "Production-grade MERN + RAG AI Chatbot backend (Express 5, Mongoose 9, Gemini OpenAI-compat API)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-index": "node scripts/initVectorIndex.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.3.0",
+    "mammoth": "^1.13.1",
+    "mongoose": "^9.13.5",
+    "multer": "^2.5.0",
+    "openai": "^7.74.1",
+    "pdf-parse": "^2.4.5"
+  }
+}

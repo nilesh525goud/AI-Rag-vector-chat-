@@ -1,0 +1,21 @@
+services:
+  mongodb-atlas-local:
+    image: mongodb/mongodb-atlas-local:latest
+    container_name: rag_atlas_local
+    hostname: mongodb
+    ports:
+      - "27018:27017"
+    # Optional: uncomment to enable auth (then update MONGO_URI accordingly)
+    # environment:
+    #   - MONGODB_INITDB_ROOT_USERNAME=admin
+    #   - MONGODB_INITDB_ROOT_PASSWORD=secret
+    volumes:
+      - atlas_db:/data/db
+      - atlas_configdb:/data/configdb
+      - atlas_mongot:/data/mongot
+    restart: unless-stopped
+
+volumes:
+  atlas_db:
+  atlas_configdb:
+  atlas_mongot:
